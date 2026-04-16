@@ -1,0 +1,10 @@
+<h1>Books</h1>
+<ul>
+    <% books.forEach(book => { %>
+        <li> Id: <%= book.id %></li>
+        <li> Title: <%= book.title %></li>
+        <li> Author: <%= book.author %></li>
+        <li> Status: <%= book.status %></li>
+        <br>
+    <% }) %>
+</ul>
